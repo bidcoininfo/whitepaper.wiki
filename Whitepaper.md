@@ -69,7 +69,7 @@ Fully Transferrable - The BDC token will be fully exchangeable and available for
 ### Buy-in project
 To insure value of the BDC Tokens, Our team will use 20% of the profit to buy-in BDC tokens. All token brought by this fund will be destroyed.
 
-##ICO
+## ICO
 600 million BDC tokens are on offer for all ICO supporters.
 Min Cap for ICO is 1000 BTC + 25000 ETH
 Hard Cap ( Max Limit ) is 2500 BTC + 60000 ETH
